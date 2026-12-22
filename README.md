@@ -1,16 +1,16 @@
-# Portfolio (première version)
+# Portfolio (first version)
 
-Première version de mon portfolio : page HTML et CSS avec Font Awesome, présentation et CV.
+First version of my portfolio: an HTML and CSS page with Font Awesome, an introduction and my CV.
 
-## Fonctionnalités
+## Features
 
-- Page de présentation
-- CV à télécharger
+- Introduction page
+- Downloadable CV
 
-## Auteur
+## Author
 
-**Yannick Magayane**, ingénieur logiciel et data scientist à Lubumbashi (RD Congo)
+**Yannick Magayane**, software engineer and data scientist in Lubumbashi, DR Congo
 
-- E-mail : [yannickmagayaneyannick@gmail.com](mailto:yannickmagayaneyannick@gmail.com)
-- LinkedIn : [yannick-magayane](https://www.linkedin.com/in/yannick-magayane-8509ba1ab/)
-- GitHub : [YannickMagayane](https://github.com/YannickMagayane)
+- Email: [yannickmagayaneyannick@gmail.com](mailto:yannickmagayaneyannick@gmail.com)
+- LinkedIn: [yannick-magayane](https://www.linkedin.com/in/yannick-magayane-8509ba1ab/)
+- GitHub: [YannickMagayane](https://github.com/YannickMagayane)
